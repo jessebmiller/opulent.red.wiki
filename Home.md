@@ -1,9 +1,3 @@
-Welcome to the opulent.red wiki!
-
-# Concept
-
-Space Opera MMO Sandbox
-
 # The situation
 
 You play as a simulation of an ancient human mind, that has just started to bootstrap itself
